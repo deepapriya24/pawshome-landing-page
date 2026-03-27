@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PawsHome — Pet Adoption Center</title>
+  <meta name="description" content="Give a pet a loving forever home. Browse dogs, cats, and more at PawsHome Adoption Center."/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ── NAVBAR ──────────────────────────────────────── -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">
+      <span class="paw">🐾</span>
+      Paws<span>Home</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#features">Why Adopt</a></li>
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#contact">Adopt Now</a></li>
+    </ul>
+    <button class="nav-cta">Find a Pet</button>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── MOBILE MENU ─────────────────────────────────── -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#features" class="mobile-link">Why Adopt</a>
+    <a href="#about" class="mobile-link">Our Story</a>
+    <a href="#contact" class="mobile-link">Adopt Now</a>
+    <a href="#contact" class="mobile-link highlight">🐾 Find a Pet →</a>
+  </div>
+
+  <!-- ── HERO ────────────────────────────────────────── -->
+  <section id="hero">
+    <div class="hero-grid">
+      <!-- Left -->
+      <div class="hero-text">
+        <div class="hero-tag">🌿 Open for adoptions · Every day</div>
+        <h1 class="hero-title">
+          Every pet deserves a<br><em>forever home</em>.
+        </h1>
+        <p class="hero-sub">
+          At PawsHome, we rescue, rehabilitate, and rehome animals in need. Thousands of loving companions are waiting to meet you.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">Adopt a pet today</a>
+          <a href="#about" class="btn-outline">Learn our story</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>2,400+</strong>
+            <span>Pets rehomed</span>
+          </div>
+          <div class="stat">
+            <strong>98%</strong>
+            <span>Happy families</span>
+          </div>
+          <div class="stat">
+            <strong>12 yrs</strong>
+            <span>Of compassion</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Decorative pet card -->
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="float-badge">New<br>arrivals!</div>
+          <div class="pet-grid">
+            <div class="pet-tile">
+              <div class="emoji">🐶</div>
+              <h4>Biscuit</h4>
+              <p>Golden Mix, 2yr</p>
+              <span class="pet-badge">Available</span>
+            </div>
+            <div class="pet-tile">
+              <div class="emoji">🐱</div>
+              <h4>Luna</h4>
+              <p>Tabby Cat, 1yr</p>
+              <span class="pet-badge urgent">Urgent</span>
+            </div>
+            <div class="pet-tile">
+              <div class="emoji">🐇</div>
+              <h4>Pepper</h4>
+              <p>Holland Lop, 3yr</p>
+              <span class="pet-badge">Available</span>
+            </div>
+            <div class="pet-tile">
+              <div class="emoji">🐦</div>
+              <h4>Mango</h4>
+              <p>Cockatiel, 4yr</p>
+              <span class="pet-badge">Available</span>
+            </div>
+          </div>
+          <p class="card-footer-text">
+            <strong>47 more pets</strong> waiting for a home right now
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FEATURES ────────────────────────────────────── -->
+  <section id="features">
+    <div class="features-header">
+      <div>
+        <p class="section-tag reveal">Why adoption matters</p>
+        <h2 class="section-title reveal">The kindest choice<br>you can <em>make</em></h2>
+      </div>
+      <p class="reveal">
+        When you adopt instead of shop, you save a life, free up shelter space for another animal, and gain a companion who'll love you unconditionally.
+      </p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon-wrap">🏠</div>
+        <h3>Pre-screened Matches</h3>
+        <p>Our team carefully matches pets to families based on lifestyle, space, and personality compatibility.</p>
+      </div>
+      <div class="feature-card reveal" style="transition-delay:0.1s">
+        <div class="feature-icon-wrap">💉</div>
+        <h3>Fully Vaccinated</h3>
+        <p>Every animal is health-checked, vaccinated, dewormed, and microchipped before adoption.</p>
+      </div>
+      <div class="feature-card reveal" style="transition-delay:0.2s">
+        <div class="feature-icon-wrap">🤝</div>
+        <h3>Post-Adoption Support</h3>
+        <p>We stay with you. Free consultations, training guides, and vet referrals for life after adoption.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon-wrap">✂️</div>
+        <h3>Spayed &amp; Neutered</h3>
+        <p>All pets come spayed or neutered, reducing health risks and helping control the stray population.</p>
+      </div>
+      <div class="feature-card reveal" style="transition-delay:0.1s">
+        <div class="feature-icon-wrap">🌿</div>
+        <h3>Ethical Rehoming</h3>
+        <p>We never support breeders or puppy mills. Every animal here was rescued, surrendered, or found.</p>
+      </div>
+      <div class="feature-card reveal" style="transition-delay:0.2s">
+        <div class="feature-icon-wrap">❤️</div>
+        <h3>Foster Program</h3>
+        <p>Not ready to adopt? Foster a pet temporarily and give them warmth while they wait for their forever home.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ────────────────────────────────────────── -->
+  <section id="about">
+    <div class="about-img-wrap reveal">
+      <div class="about-blob">🐾</div>
+      <div class="about-top-card">
+        <strong>150+</strong>
+        <span>Pets rescued monthly</span>
+      </div>
+      <div class="about-floating-card">
+        <div class="icon">🏆</div>
+        <div>
+          <strong>Award-winning</strong>
+          <span>Best Shelter 2024</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-text">
+      <p class="section-tag reveal">Our story</p>
+      <h2 class="section-title reveal">Built on love,<br>run with <em>purpose</em></h2>
+      <p class="reveal">
+        PawsHome was founded in 2012 by a group of animal lovers who believed every creature deserved dignity, care, and a warm home. What started as a small foster network has grown into a full-service adoption center serving thousands of families every year.
+      </p>
+      <p class="reveal">
+        We believe the bond between a human and a rescue pet is unlike any other — it's mutual, healing, and profoundly life-changing for both. Our volunteers pour their hearts into every animal we receive.
+      </p>
+      <ul class="values-list reveal">
+        <li><span class="check">✓</span> No-kill shelter — always</li>
+        <li><span class="check">✓</span> 100% volunteer-run with transparent funding</li>
+        <li><span class="check">✓</span> Weekend meet &amp; greet events</li>
+        <li><span class="check">✓</span> Special needs animals welcome</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── CONTACT / FOOTER ─────────────────────────────── -->
+  <section id="contact">
+    <div class="contact-grid">
+      <!-- Left info -->
+      <div class="contact-left">
+        <p class="section-tag reveal">Get started</p>
+        <h2 class="section-title reveal">Ready to open<br>your heart &amp; <em>home</em>?</h2>
+        <p class="reveal">
+          Fill out the quick form or reach out directly. Our adoption team typically responds within 24 hours — we'd love to help you find your perfect companion.
+        </p>
+        <div class="contact-ways reveal">
+          <a href="mailto:hello@pawshome.org" class="contact-way">
+            <span class="way-icon">📧</span>
+            <div>
+              <strong>Email us</strong>
+              <span>hello@pawshome.org</span>
+            </div>
+          </a>
+          <a href="tel:+15551234567" class="contact-way">
+            <span class="way-icon">📞</span>
+            <div>
+              <strong>Call us</strong>
+              <span>+1 (555) 123-4567</span>
+            </div>
+          </a>
+          <a href="#" class="contact-way">
+            <span class="way-icon">📍</span>
+            <div>
+              <strong>Visit us</strong>
+              <span>42 Willow Lane, Springfield</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right form -->
+      <form class="contact-form reveal" id="adoptForm" novalidate>
+        <h3>Start your adoption 🐾</h3>
+        <div class="form-row">
+          <div class="field">
+            <label for="fname">First name</label>
+            <input type="text" id="fname" placeholder="Jane" required/>
+          </div>
+          <div class="field">
+            <label for="lname">Last name</label>
+            <input type="text" id="lname" placeholder="Doe" required/>
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" placeholder="jane@example.com" required/>
+        </div>
+        <div class="field">
+          <label for="pettype">What kind of pet are you looking for?</label>
+          <select id="pettype">
+            <option value="">Select an animal...</option>
+            <option>Dog</option>
+            <option>Cat</option>
+            <option>Rabbit</option>
+            <option>Bird</option>
+            <option>Other / Surprise me!</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="msg">Tell us about your home &amp; lifestyle</label>
+          <textarea id="msg" placeholder="e.g. I have a backyard, work from home, live alone…"></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send message →</button>
+      </form>
+    </div>
+
+    <!-- Footer bar -->
+    <div class="footer-bar">
+      <p>© 2026 PawsHome Adoption Center · Made with 🐾 for animals everywhere</p>
+      <ul class="footer-links">
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Facebook</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
